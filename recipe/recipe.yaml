@@ -1,5 +1,5 @@
 context:
-  version: "2.4.5"
+  version: "2.4.6"
 
 recipe:
   name: libzeem
@@ -7,7 +7,7 @@ recipe:
 
 source:
   url: https://forge.hekkelman.net/maarten/zeem/archive/v${{ version }}.tar.gz
-  sha256: 1e8bd9b2e52378308ee8766133e096f7c9d7d86b60ac6f5035390dd0ce3928d1
+  sha256: 35f402df93708555b2eca22ce48983deeb9400ea665e02f1c6bb667a89cd228f
 
 build:
   number: 0
